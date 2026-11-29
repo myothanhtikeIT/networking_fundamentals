@@ -1,6 +1,6 @@
 # IT Administrator Toolkit Reference
 
-good tools for Windows administration, troubleshooting, network discovery, and infrastructure monitoring.
+Collection of good tools for Windows administration, troubleshooting, network discovery, and infrastructure monitoring.
 ---
 ## Windows administration and troubleshooting
 ### Windows Admin Toolkit
@@ -9,8 +9,9 @@ good tools for Windows administration, troubleshooting, network discovery, and i
 - **Platform:** for Windows OS
 - **What it is:** Provides a categorized GUI for common Windows diagnostics and maintenance commands. The project includes command descriptions, safety notes, command previews, and guarded execution.
 - browse a command catalogue, understand what a command does, and run it from a GUI.
-- **Link**
+- **Link to download**
   - [GitHub repository](https://github.com/DimitrisLai/Windows-Admin-Toolkit)
+  **Docs & History**
   - [Releases](https://github.com/DimitrisLai/Windows-Admin-Toolkit/releases)
 
 ### Windows Admin Center (Microsoft)
