@@ -142,11 +142,5 @@ inspect the script and its source first, and download tools only from sources.
   - [Introduction and architecture](https://www.zabbix.com/documentation/current/en/manual/introduction)
   - [Trigger/problem detection](https://www.zabbix.com/documentation/current/en/manual/config/triggers)
 
----
-
-### note about lab resources
-
-- A monitoring platform can use meaningful memory and storage, especially when collecting and retaining historical metrics. 
-- Given a host with limited RAM, begin with one monitoring platform at a time. No need to install/learn LibreNMS, Zabbix, and Netdisco running simultaneously to learn their core concepts and stuff.
 
 ---
