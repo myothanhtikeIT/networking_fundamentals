@@ -11,7 +11,7 @@ Collection of good tools for Windows administration, troubleshooting, network di
 - browse a command catalogue, understand what a command does, and run it from a GUI.
 - **Link to download**
   - [GitHub repository](https://github.com/DimitrisLai/Windows-Admin-Toolkit)
-  **Docs & History**
+-  **Docs & History**
   - [Releases](https://github.com/DimitrisLai/Windows-Admin-Toolkit/releases)
 
 ### Windows Admin Center (Microsoft)
