@@ -146,12 +146,12 @@ inspect the script and its source first, and download tools only from sources.
 ---
 ## Additional tools
 - Grafana 
-Grafana is a visual dashboard tool that turns raw system data into easy-to-read charts, graphs, and alerts, like a car dashboard, engine collects speed and fuel data, and the dashboard shows it to users clearly.
+    - Grafana is a visual dashboard tool that turns raw system data into easy-to-read charts, graphs, and alerts, like a car dashboard, engine collects speed and fuel data, and the dashboard shows it to users clearly.
 - Uptime Kuma
-Monitor whether websites, servers, and services are online.
+    - Monitor whether websites, servers, and services are online.
 - AdGuard Home
-Network-wide DNS filtering and ad blocking.
+    - Network-wide DNS filtering and ad blocking.
 - Nextcloud
-file storage and collaboration platform, similar to a private cloud drive.
+    - file storage and collaboration platform, similar to a private cloud drive.
 - Vaultwarden
-A lightweight alternative server compatible with Bitwarden clients.
+    - A lightweight alternative server compatible with Bitwarden clients.
