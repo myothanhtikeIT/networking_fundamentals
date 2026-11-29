@@ -147,6 +147,7 @@ inspect the script and its source first, and download tools only from sources.
 ## Additional tools
 - Grafana 
     - Grafana is a visual dashboard tool that turns raw system data into easy-to-read charts, graphs, and alerts, like a car dashboard, engine collects speed and fuel data, and the dashboard shows it to users clearly.
+        - **clarification** Zabbix is a complete monitoring system that collects and stores data, while Grafana is mainly a visualization tool that displays data collected by other systems. They overlap in showing graphs and sending alerts, which is why sometimes it's confusing, but in real world many teams often use both together. :)
 - Uptime Kuma
     - Monitor whether websites, servers, and services are online.
 - AdGuard Home
