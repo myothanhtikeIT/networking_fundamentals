@@ -8,11 +8,11 @@ good tools for Windows administration, troubleshooting, network discovery, and i
 
 ### Windows Admin Toolkit
 
-- **Type:** Third-party Windows GUI utility
-- **Platform:** Windows 10/11
+- **Type:** 3rd party Windows GUI utility
+- **Platform:** for Windows OS
 - **What it is:** Provides a categorized GUI for common Windows diagnostics and maintenance commands. The project includes command descriptions, safety notes, command previews, and guarded execution.
 - browse a command catalogue, understand what a command does, and run it from a GUI.
-- **don'ts:** Do not bypass SmartScreen or organizational security controls just to run it. Check the release's published SHA-256 checksums if downloading a release archive.
+- Do not bypass SmartScreen or organizational security controls just to run it. Check release's published SHA-256 checksums if downloading a release archive.
 - **Links:**
   - [GitHub repository](https://github.com/DimitrisLai/Windows-Admin-Toolkit)
   - [Releases](https://github.com/DimitrisLai/Windows-Admin-Toolkit/releases)
@@ -21,18 +21,18 @@ good tools for Windows administration, troubleshooting, network discovery, and i
 
 - **Type:** Browser-based Windows Server management platform
 - **Platform:** Windows Server and supported Windows management hosts
-- **What it does:** Provides a web-based interface for managing servers and clusters. Depending on the installed experience and extensions, tools include events, certificates, devices, networking, registry, roles and features, storage, updates, DHCP, DNS, firewall, PowerShell, processes, services, and more.
-- **Why explore it:** Useful for learning day-to-day Windows Server administration without relying exclusively on Remote Desktop and individual MMC consoles.
-- **Important distinction:** Windows Admin Center is a server administration platform, not simply a collection of local troubleshooting scripts.
+- **What it is:** Provides a web-based interface for managing servers and clusters. Depending on the installed experience and extensions, tools include events, certificates, devices, networking, registry, roles and features, storage, updates, DHCP, DNS, firewall, PowerShell, processes, services, and more.
+- Useful for learning day-to-day Windows Server administration without relying exclusively on Remote Desktop and individual MMC consoles.
+- **distinction:** Windows Admin Center is a server administration platform, not simply a collection of local troubleshooting scripts.
 - **Links:**
   - [Microsoft overview](https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/overview)
   - [Manage servers and available tools](https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/use/manage-servers)
 
-### 1.3 Microsoft Sysinternals Suite
+### Microsoft Sysinternals Suite
 
 - **Type:** Collection of Windows troubleshooting and diagnostic utilities
 - **Platform:** Windows
-- **What it does:** Offers specialist tools for investigating processes, startup programs, file and registry activity, TCP connections, memory, Windows internals, and remote administration.
+- **What is this:** Offers specialist tools for investigating processes, startup programs, file and registry activity, TCP connections, memory, Windows internals, and remote administration.
 - **Useful utilities to learn first:**
   - **Process Explorer:** Inspect processes, handles, DLLs, and process relationships.
   - **Process Monitor:** Observe file-system, Registry, and process/thread activity in real time.
@@ -41,38 +41,39 @@ good tools for Windows administration, troubleshooting, network discovery, and i
   - **RAMMap:** Investigate physical memory usage.
   - **PsExec:** Run processes remotely; use carefully and only where authorized.
   - **Sysmon:** Record detailed system activity for security monitoring when deployed and configured.
-- **Why explore it:** These utilities are common references for deeper Windows troubleshooting and are worth knowing even if you do not use every tool regularly.
+- These utilities are common references for deeper Windows troubleshooting and are worth knowing.
 - **Links:**
   - [Official Sysinternals Suite download](https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite)
   - [Complete Sysinternals utilities catalog](https://learn.microsoft.com/en-us/sysinternals/downloads/)
 
 ---
 
-## 2. PowerShell script collections
+## PowerShell script collections
 
-These projects are useful for studying how administrators package repeatable tasks into scripts. Review the code before running it, especially scripts that change security settings, accounts, firewall rules, files, or remote machines.
+These projects are useful for studying how administrators package repeatable tasks into scripts. 
+Review the code before running it, especially scripts that change security settings, accounts, firewall rules, files, or remote machines.
 
-### 2.1 SysAdmin-PS-Toolkit
+### SysAdmin-PS-Toolkit
 
 - **Type:** Community PowerShell script collection
 - **Platform:** Windows 10/11 and Windows Server (check each script's requirements)
-- **What it contains:** The repository describes a collection of scripts for diagnostics, reporting, security, maintenance, software management, and remote administration.
-- **Examples:** System inventory, disk-space reporting, network diagnostics, event-log analysis, performance monitoring, firewall configuration, software inventory, and remote PowerShell execution.
-- **Why explore it:** A practical source of examples for script organization, comment-based help, parameters, error handling, logging, and confirmation prompts.
-- **Caution:** Some scripts make changes or perform remote actions. Pay attention to administrator requirements, preview modes, WinRM configuration, and explicit execution switches.
+- **What it has:** The repository describes a collection of scripts for diagnostics, reporting, security, maintenance, software management, and remote administration.
+- **examples:** System inventory, disk-space reporting, network diagnostics, event-log analysis, performance monitoring, firewall configuration, software inventory, and remote PowerShell execution.
+- A practical source of examples for script organization, comment-based help, parameters, error handling, logging, and confirmation prompts.
+- Some scripts make changes or perform remote actions. Need to pay attention to administrator requirements, preview modes, WinRM configuration, and explicit execution switches.
 - **Link:** [GitHub repository](https://github.com/MahmoudNoureddine/SysAdmin-PS-Toolkit)
 
-### 2.2 SCAR.DEV Windows Admin Toolkit
+### SCAR.DEV Windows Admin Toolkit
 
 - **Type:** Small, read-only PowerShell diagnostic toolkit
 - **Platform:** Windows
-- **What it does:** The project describes five diagnostic tools available both as standalone PowerShell scripts and as functions in an optional module. It returns structured results that can be converted to JSON or CSV.
-- **Examples:** System health snapshot, pending reboot check, disk-space check, event-log summary, and network check.
-- **Why explore it:** Particularly useful for studying scripts that gather information without changing the machine, and for seeing how structured output can feed another application.
-- **Caution:** This is a small, early-stage community project. Review the code and test it before relying on its results.
+- **What is it:** The project describes five diagnostic tools available both as standalone PowerShell scripts and as functions in an optional module. It returns structured results that can be converted to JSON or CSV.
+- **examples** System health snapshot, pending reboot check, disk-space check, event-log summary, and network check.
+- Particularly useful for studying scripts that gather information without changing the machine, and for seeing how structured output can feed another application.
+- This is a small, early-stage community project. Review the code and test it before relying on its results.
 - **Link:** [GitHub repository](https://github.com/scardotdev/WindowsAdminToolkit)
 
-### 2.3 WinTools
+### WinTools
 
 - **Type:** Searchable Windows utility catalog and PowerShell launcher
 - **Platform:** Windows / PowerShell
